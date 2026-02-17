@@ -39,7 +39,7 @@ const Calendra = () => {
     };
 
     const generateCalendarDays = (year, month) => {
-        const days = [];
+        const days = [  ];
         const today = new Date();
         const startDate = new Date(year, month, 1);
         const endDate = new Date(year, month + 1, 0);
